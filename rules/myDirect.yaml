@@ -5,7 +5,7 @@ payload:
   - DOMAIN-KEYWORD,zhihu
   - DOMAIN-KEYWORD,weibo
   - DOMAIN-KEYWORD,bilibili
-  - DOMAIN-KEYWORD,qq.com
+  - DOMAIN-SUFFIX,qq.com
   - DOMAIN-KEYWORD,taobao
   - DOMAIN-KEYWORD,tmall
   - DOMAIN-KEYWORD,alibaba
