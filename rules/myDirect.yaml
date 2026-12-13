@@ -11,3 +11,4 @@ payload:
   - DOMAIN-KEYWORD,alibaba
   - DOMAIN-KEYWORD,jd.com
   - DOMAIN-KEYWORD,meituan
+  - DOMAIN-SUFFIX,zimulx.com # TB Emby
