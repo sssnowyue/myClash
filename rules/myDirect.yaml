@@ -9,6 +9,6 @@ payload:
   - DOMAIN-KEYWORD,taobao
   - DOMAIN-KEYWORD,tmall
   - DOMAIN-KEYWORD,alibaba
-  - DOMAIN-KEYWORD,jd.com
+  - DOMAIN-SUFFIX,jd.com
   - DOMAIN-KEYWORD,meituan
   - DOMAIN-SUFFIX,zimulx.com # TB Emby
